@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111319">
+  <link rel="icon" href="data:,">
+  <title>Prompt Studio Public · ComfyUI</title>
+  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/studio.css">
+  <script type="module" src="/app.mjs"></script>
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar" id="sidebar" aria-label="对话"></aside>
+    <main class="workspace" id="workspace">
+      <header id="topbar" class="topbar"></header>
+      <div id="feed" class="feed"></div>
+      <button hidden id="jump-latest" type="button" data-cmd="latest" class="small">↓ 回到最新消息</button>
+      <div id="composer" class="composer-area"></div>
+    </main>
+    <aside class="inspector" id="inspector" aria-label="生成参数"></aside>
+  </div>
+  <dialog id="dialog"></dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
